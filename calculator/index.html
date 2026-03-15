@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="A fully responsive and accessible calculator">
+    <title>Accessible Calculator</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <main class="calculator-container">
+        <div class="calculator" role="application" aria-label="Calculator">
+            <!-- Display with aria-live for screen readers -->
+            <div class="display" role="region" aria-live="polite" aria-atomic="true">
+                <div class="display-previous" aria-label="Previous calculation"></div>
+                <div class="display-current" aria-label="Current input" id="display">0</div>
+            </div>
+
+            <!-- Calculator Buttons -->
+            <div class="buttons" role="group" aria-label="Calculator buttons">
+                <!-- Row 1 -->
+                <button class="btn btn-function"
+                        aria-label="Clear all"
+                        data-action="clear">C</button>
+                <button class="btn btn-function"
+                        aria-label="Delete last digit"
+                        data-action="delete">DEL</button>
+                <button class="btn btn-operator"
+                        aria-label="Percent"
+                        data-action="percent">%</button>
+                <button class="btn btn-operator"
+                        aria-label="Divide"
+                        data-action="operator"
+                        data-operator="/">÷</button>
+
+                <!-- Row 2 -->
+                <button class="btn btn-number"
+                        aria-label="Seven"
+                        data-action="number"
+                        data-number="7">7</button>
+                <button class="btn btn-number"
+                        aria-label="Eight"
+                        data-action="number"
+                        data-number="8">8</button>
+                <button class="btn btn-number"
+                        aria-label="Nine"
+                        data-action="number"
+                        data-number="9">9</button>
+                <button class="btn btn-operator"
+                        aria-label="Multiply"
+                        data-action="operator"
+                        data-operator="*">×</button>
+
+                <!-- Row 3 -->
+                <button class="btn btn-number"
+                        aria-label="Four"
+                        data-action="number"
+                        data-number="4">4</button>
+                <button class="btn btn-number"
+                        aria-label="Five"
+                        data-action="number"
+                        data-number="5">5</button>
+                <button class="btn btn-number"
+                        aria-label="Six"
+                        data-action="number"
+                        data-number="6">6</button>
+                <button class="btn btn-operator"
+                        aria-label="Subtract"
+                        data-action="operator"
+                        data-operator="-">−</button>
+
+                <!-- Row 4 -->
+                <button class="btn btn-number"
+                        aria-label="One"
+                        data-action="number"
+                        data-number="1">1</button>
+                <button class="btn btn-number"
+                        aria-label="Two"
+                        data-action="number"
+                        data-number="2">2</button>
+                <button class="btn btn-number"
+                        aria-label="Three"
+                        data-action="number"
+                        data-number="3">3</button>
+                <button class="btn btn-operator"
+                        aria-label="Add"
+                        data-action="operator"
+                        data-operator="+">+</button>
+
+                <!-- Row 5 -->
+                <button class="btn btn-number btn-zero"
+                        aria-label="Zero"
+                        data-action="number"
+                        data-number="0">0</button>
+                <button class="btn btn-number"
+                        aria-label="Decimal point"
+                        data-action="decimal">.</button>
+                <button class="btn btn-equals"
+                        aria-label="Equals"
+                        data-action="equals">=</button>
+            </div>
+        </div>
+    </main>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
